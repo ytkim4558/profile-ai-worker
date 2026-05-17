@@ -1,0 +1,8 @@
+name = "profile-ai-worker"
+main = "src/index.js"
+compatibility_date = "2026-05-17"
+
+[vars]
+ALLOWED_ORIGIN = "https://ytkim4558.github.io"
+OPENAI_MODEL = "gpt-5.4-mini"
+OPENAI_REASONING_EFFORT = "low"

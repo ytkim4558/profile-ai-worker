@@ -1,0 +1,14 @@
+{
+  "name": "profile-ai-worker",
+  "version": "0.1.0",
+  "description": "Cloudflare Worker backend for the profile assistant on ytkim4558.github.io.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
